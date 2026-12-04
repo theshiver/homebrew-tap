@@ -1,6 +1,6 @@
 cask "apple-silicon-printer-drivers" do
-  version "2.0.8"
-  sha256 "cb9ca35bac0c8943b4752bef0b663116846ede2bf4037d6faec5d50b97175c37"
+  version "2.0.9"
+  sha256 "9122ce76dbadd0b158718fe233a26e5adb0d74b4d0b19975f9f9deffd20703f2"
 
   url "https://github.com/theshiver/apple-silicon-printer-drivers/releases/download/v#{version}/AppleSilicon-Printer-Drivers-#{version}.pkg"
   name "Apple Silicon Printer Drivers"
