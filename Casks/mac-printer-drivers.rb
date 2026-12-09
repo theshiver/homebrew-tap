@@ -1,4 +1,4 @@
-cask "apple-silicon-printer-drivers" do
+cask "mac-printer-drivers" do
   version "2.1.0"
   sha256 "98c875fac833c88b770ea489c8c820a7f0e7695257862a04f9e4ed68489c0a37"
 
