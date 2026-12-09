@@ -1,9 +1,9 @@
 cask "apple-silicon-printer-drivers" do
-  version "2.0.9"
-  sha256 "9122ce76dbadd0b158718fe233a26e5adb0d74b4d0b19975f9f9deffd20703f2"
+  version "2.1.0"
+  sha256 "98c875fac833c88b770ea489c8c820a7f0e7695257862a04f9e4ed68489c0a37"
 
-  url "https://github.com/theshiver/apple-silicon-printer-drivers/releases/download/v#{version}/AppleSilicon-Printer-Drivers-#{version}.pkg"
-  name "Apple Silicon Printer Drivers"
+  url "https://github.com/theshiver/apple-silicon-printer-drivers/releases/download/v#{version}/Mac-Printer-Drivers-#{version}.pkg"
+  name "Mac Printer Drivers"
   desc "Native arm64 drivers for 3,700+ printers, plus AirPrint for iPhone and iPad"
   homepage "https://macprinterdrivers.com/"
 
@@ -15,14 +15,14 @@ cask "apple-silicon-printer-drivers" do
   depends_on arch: :arm64
   depends_on macos: :monterey
 
-  pkg "AppleSilicon-Printer-Drivers-#{version}.pkg"
+  pkg "Mac-Printer-Drivers-#{version}.pkg"
 
   uninstall script:  {
               executable: "/Library/Printers/Gutenprint/bin/airprint-share",
               args:       ["set"],
               sudo:       false,
             },
-            pkgutil: "com.github.apple-silicon-printer-drivers",
+            pkgutil: "com.macprinterdrivers",
             delete:  [
               "/Library/Printers/Gutenprint",
               "/usr/local/bin/gutenprint-add",
