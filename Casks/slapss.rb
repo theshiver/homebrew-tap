@@ -1,6 +1,6 @@
 cask "slapss" do
-  version "2.4.1"
-  sha256 "9db06d5a879e9267873f44e9c22516cd62449d1dd26fb4d45afedeeeafefc373"
+  version "2.4.2"
+  sha256 "0de685830f98acbb90079242a7610a0b7d94e05f16c855b7e1e3309cc99e6acd"
 
   url "https://github.com/theshiver/slapss-app/releases/download/v#{version}/Slapss-#{version}.zip"
   name "Slapss"
