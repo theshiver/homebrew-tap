@@ -1,6 +1,6 @@
 cask "mac-printer-drivers" do
-  version "2.1.4"
-  sha256 "dd7a3c875fd460802f3a07902e3dffc7007ef6ed0defe332a67f8fe4d63a47a4"
+  version "2.1.5"
+  sha256 "9d3b4bb279667602a68201d5bf1c395621e4150a2975afd39f474eefdaf6455e"
 
   url "https://github.com/theshiver/apple-silicon-printer-drivers/releases/download/v#{version}/Mac-Printer-Drivers-#{version}.pkg"
   name "Mac Printer Drivers"
